@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+.next/
+dist/
+build/
+*.xcuserstate
+*.zip
+*.xlsx
+*.csv
+*.mov
+*.mp4
+*.pdf
+DROP_EXPORTS_HERE/
+Portable_Memory_*.txt
+Memory_Save.xlsx
